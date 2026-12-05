@@ -5526,6 +5526,83 @@
       "fuku": null
      }
     }
+   },
+   {
+    "t": "2026-12-05T13:29:40.421628+09:00",
+    "odds": {
+     "1": {
+      "tan": 102.1,
+      "fuku": null
+     },
+     "2": {
+      "tan": 10.0,
+      "fuku": null
+     },
+     "3": {
+      "tan": 52.0,
+      "fuku": null
+     },
+     "4": {
+      "tan": 102.3,
+      "fuku": null
+     },
+     "5": {
+      "tan": 89.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 24.9,
+      "fuku": null
+     },
+     "7": {
+      "tan": 126.1,
+      "fuku": null
+     },
+     "8": {
+      "tan": 18.1,
+      "fuku": null
+     },
+     "9": {
+      "tan": 9.3,
+      "fuku": null
+     },
+     "10": {
+      "tan": 60.7,
+      "fuku": null
+     },
+     "11": {
+      "tan": 58.7,
+      "fuku": null
+     },
+     "12": {
+      "tan": 108.9,
+      "fuku": null
+     },
+     "13": {
+      "tan": 9.2,
+      "fuku": null
+     },
+     "14": {
+      "tan": 81.0,
+      "fuku": null
+     },
+     "15": {
+      "tan": 2.3,
+      "fuku": null
+     },
+     "16": {
+      "tan": 18.4,
+      "fuku": null
+     },
+     "17": {
+      "tan": 5.0,
+      "fuku": null
+     },
+     "18": {
+      "tan": 20.8,
+      "fuku": null
+     }
+    }
    }
   ]
  },
@@ -5661,6 +5738,435 @@
      },
      "7": {
       "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:29:44.983624+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.3,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.7,
+      "fuku": null
+     },
+     "6": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:32:54.243804+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.3,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.7,
+      "fuku": null
+     },
+     "6": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:34:04.782368+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.3,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.7,
+      "fuku": null
+     },
+     "6": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:35:10.283738+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.3,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.7,
+      "fuku": null
+     },
+     "6": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:36:16.046907+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.3,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.7,
+      "fuku": null
+     },
+     "6": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:37:26.104532+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.3,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.7,
+      "fuku": null
+     },
+     "6": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:38:31.749535+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.3,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.7,
+      "fuku": null
+     },
+     "6": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:39:07.269121+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.3,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.7,
+      "fuku": null
+     },
+     "6": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:40:16.807139+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.3,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.7,
+      "fuku": null
+     },
+     "6": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 3.1,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:41:22.318576+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.8,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.9,
+      "fuku": null
+     },
+     "3": {
+      "tan": 2.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 75.9,
+      "fuku": null
+     },
+     "5": {
+      "tan": 26.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "7": {
+      "tan": 4.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:42:27.914209+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.8,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.9,
+      "fuku": null
+     },
+     "3": {
+      "tan": 2.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 75.9,
+      "fuku": null
+     },
+     "5": {
+      "tan": 26.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "7": {
+      "tan": 4.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:43:38.089947+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.8,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.9,
+      "fuku": null
+     },
+     "3": {
+      "tan": 2.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 75.9,
+      "fuku": null
+     },
+     "5": {
+      "tan": 26.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "7": {
+      "tan": 4.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:44:56.195018+09:00",
+    "odds": {
+     "1": {
+      "tan": 4.8,
+      "fuku": null
+     },
+     "2": {
+      "tan": 5.9,
+      "fuku": null
+     },
+     "3": {
+      "tan": 2.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 75.9,
+      "fuku": null
+     },
+     "5": {
+      "tan": 26.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "7": {
+      "tan": 4.0,
       "fuku": null
      }
     }
@@ -5898,6 +6404,918 @@
       "fuku": null
      }
     }
+   },
+   {
+    "t": "2026-12-05T13:29:49.592049+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:32:58.988352+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:36:20.531540+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:39:27.158437+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:42:32.478999+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:43:42.666183+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:45:00.771483+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:46:05.490881+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:47:15.605610+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:48:21.472025+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:49:11.991748+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:50:23.300832+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 8.3,
+      "fuku": null
+     },
+     "3": {
+      "tan": 15.5,
+      "fuku": null
+     },
+     "4": {
+      "tan": 30.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 14.4,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 8.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 63.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 55.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 45.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 6.0,
+      "fuku": null
+     },
+     "13": {
+      "tan": 51.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:51:28.063537+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.2,
+      "fuku": null
+     },
+     "2": {
+      "tan": 13.8,
+      "fuku": null
+     },
+     "3": {
+      "tan": 23.8,
+      "fuku": null
+     },
+     "4": {
+      "tan": 35.3,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.6,
+      "fuku": null
+     },
+     "6": {
+      "tan": 18.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 10.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 121.6,
+      "fuku": null
+     },
+     "10": {
+      "tan": 74.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 66.5,
+      "fuku": null
+     },
+     "12": {
+      "tan": 3.7,
+      "fuku": null
+     },
+     "13": {
+      "tan": 85.4,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:52:33.582414+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.2,
+      "fuku": null
+     },
+     "2": {
+      "tan": 13.8,
+      "fuku": null
+     },
+     "3": {
+      "tan": 23.8,
+      "fuku": null
+     },
+     "4": {
+      "tan": 35.3,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.6,
+      "fuku": null
+     },
+     "6": {
+      "tan": 18.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 10.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 121.6,
+      "fuku": null
+     },
+     "10": {
+      "tan": 74.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 66.5,
+      "fuku": null
+     },
+     "12": {
+      "tan": 3.7,
+      "fuku": null
+     },
+     "13": {
+      "tan": 85.4,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:53:44.303203+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.2,
+      "fuku": null
+     },
+     "2": {
+      "tan": 13.8,
+      "fuku": null
+     },
+     "3": {
+      "tan": 23.8,
+      "fuku": null
+     },
+     "4": {
+      "tan": 35.3,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.6,
+      "fuku": null
+     },
+     "6": {
+      "tan": 18.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 10.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 121.6,
+      "fuku": null
+     },
+     "10": {
+      "tan": 74.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 66.5,
+      "fuku": null
+     },
+     "12": {
+      "tan": 3.7,
+      "fuku": null
+     },
+     "13": {
+      "tan": 85.4,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:54:54.687803+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.2,
+      "fuku": null
+     },
+     "2": {
+      "tan": 13.8,
+      "fuku": null
+     },
+     "3": {
+      "tan": 23.8,
+      "fuku": null
+     },
+     "4": {
+      "tan": 35.3,
+      "fuku": null
+     },
+     "5": {
+      "tan": 5.6,
+      "fuku": null
+     },
+     "6": {
+      "tan": 18.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 10.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 121.6,
+      "fuku": null
+     },
+     "10": {
+      "tan": 74.2,
+      "fuku": null
+     },
+     "11": {
+      "tan": 66.5,
+      "fuku": null
+     },
+     "12": {
+      "tan": 3.7,
+      "fuku": null
+     },
+     "13": {
+      "tan": 85.4,
+      "fuku": null
+     }
+    }
    }
   ]
  },
@@ -5938,6 +7356,339 @@
      },
      "8": {
       "tan": 2.8,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:28:28.926357+09:00",
+    "odds": {
+     "1": {
+      "tan": 19.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 40.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 2.5,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 31.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:43:47.320914+09:00",
+    "odds": {
+     "1": {
+      "tan": 19.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 40.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 2.5,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 31.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:46:55.976482+09:00",
+    "odds": {
+     "1": {
+      "tan": 19.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 40.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 2.5,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 31.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:50:02.696176+09:00",
+    "odds": {
+     "1": {
+      "tan": 19.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 40.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 2.5,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 31.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:53:09.472657+09:00",
+    "odds": {
+     "1": {
+      "tan": 19.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 40.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 2.5,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 31.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:54:20.016288+09:00",
+    "odds": {
+     "1": {
+      "tan": 19.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 40.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 2.5,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 31.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:55:30.277693+09:00",
+    "odds": {
+     "1": {
+      "tan": 19.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 40.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 2.5,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 31.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:56:34.919233+09:00",
+    "odds": {
+     "1": {
+      "tan": 19.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 40.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 2.5,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 31.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:57:40.534135+09:00",
+    "odds": {
+     "1": {
+      "tan": 19.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 40.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 2.5,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 31.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 6.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.0,
       "fuku": null
      }
     }
@@ -6016,6 +7767,144 @@
       "fuku": null
      }
     }
+   },
+   {
+    "t": "2026-12-05T13:28:33.523078+09:00",
+    "odds": {
+     "1": {
+      "tan": 2.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 34.9,
+      "fuku": null
+     },
+     "3": {
+      "tan": 46.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 74.2,
+      "fuku": null
+     },
+     "5": {
+      "tan": 33.6,
+      "fuku": null
+     },
+     "6": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "7": {
+      "tan": 69.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 17.7,
+      "fuku": null
+     },
+     "9": {
+      "tan": 25.7,
+      "fuku": null
+     },
+     "10": {
+      "tan": 65.4,
+      "fuku": null
+     },
+     "11": {
+      "tan": 17.6,
+      "fuku": null
+     },
+     "12": {
+      "tan": 9.7,
+      "fuku": null
+     },
+     "13": {
+      "tan": 35.2,
+      "fuku": null
+     },
+     "14": {
+      "tan": 13.9,
+      "fuku": null
+     },
+     "15": {
+      "tan": 85.9,
+      "fuku": null
+     },
+     "16": {
+      "tan": 6.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:43:51.930738+09:00",
+    "odds": {
+     "1": {
+      "tan": 2.9,
+      "fuku": null
+     },
+     "2": {
+      "tan": 34.9,
+      "fuku": null
+     },
+     "3": {
+      "tan": 46.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 74.2,
+      "fuku": null
+     },
+     "5": {
+      "tan": 33.6,
+      "fuku": null
+     },
+     "6": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "7": {
+      "tan": 69.2,
+      "fuku": null
+     },
+     "8": {
+      "tan": 17.7,
+      "fuku": null
+     },
+     "9": {
+      "tan": 25.7,
+      "fuku": null
+     },
+     "10": {
+      "tan": 65.4,
+      "fuku": null
+     },
+     "11": {
+      "tan": 17.6,
+      "fuku": null
+     },
+     "12": {
+      "tan": 9.7,
+      "fuku": null
+     },
+     "13": {
+      "tan": 35.2,
+      "fuku": null
+     },
+     "14": {
+      "tan": 13.9,
+      "fuku": null
+     },
+     "15": {
+      "tan": 85.9,
+      "fuku": null
+     },
+     "16": {
+      "tan": 6.0,
+      "fuku": null
+     }
+    }
    }
   ]
  },
@@ -6060,6 +7949,88 @@
      },
      "9": {
       "tan": 7.6,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:28:37.974147+09:00",
+    "odds": {
+     "1": {
+      "tan": 48.5,
+      "fuku": null
+     },
+     "2": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 5.8,
+      "fuku": null
+     },
+     "4": {
+      "tan": 10.2,
+      "fuku": null
+     },
+     "5": {
+      "tan": 23.0,
+      "fuku": null
+     },
+     "6": {
+      "tan": 6.6,
+      "fuku": null
+     },
+     "7": {
+      "tan": 12.4,
+      "fuku": null
+     },
+     "8": {
+      "tan": 2.2,
+      "fuku": null
+     },
+     "9": {
+      "tan": 8.6,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:43:56.501714+09:00",
+    "odds": {
+     "1": {
+      "tan": 48.5,
+      "fuku": null
+     },
+     "2": {
+      "tan": 7.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 5.8,
+      "fuku": null
+     },
+     "4": {
+      "tan": 10.2,
+      "fuku": null
+     },
+     "5": {
+      "tan": 23.0,
+      "fuku": null
+     },
+     "6": {
+      "tan": 6.6,
+      "fuku": null
+     },
+     "7": {
+      "tan": 12.4,
+      "fuku": null
+     },
+     "8": {
+      "tan": 2.2,
+      "fuku": null
+     },
+     "9": {
+      "tan": 8.6,
       "fuku": null
      }
     }
@@ -6138,6 +8109,144 @@
       "fuku": null
      }
     }
+   },
+   {
+    "t": "2026-12-05T13:28:42.612440+09:00",
+    "odds": {
+     "1": {
+      "tan": 16.5,
+      "fuku": null
+     },
+     "2": {
+      "tan": 59.2,
+      "fuku": null
+     },
+     "3": {
+      "tan": 14.2,
+      "fuku": null
+     },
+     "4": {
+      "tan": 23.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 16.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 11.3,
+      "fuku": null
+     },
+     "7": {
+      "tan": 10.1,
+      "fuku": null
+     },
+     "8": {
+      "tan": 5.5,
+      "fuku": null
+     },
+     "9": {
+      "tan": 44.8,
+      "fuku": null
+     },
+     "10": {
+      "tan": 23.3,
+      "fuku": null
+     },
+     "11": {
+      "tan": 12.9,
+      "fuku": null
+     },
+     "12": {
+      "tan": 7.2,
+      "fuku": null
+     },
+     "13": {
+      "tan": 14.2,
+      "fuku": null
+     },
+     "14": {
+      "tan": 5.9,
+      "fuku": null
+     },
+     "15": {
+      "tan": 29.4,
+      "fuku": null
+     },
+     "16": {
+      "tan": 12.5,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:44:01.075349+09:00",
+    "odds": {
+     "1": {
+      "tan": 16.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 54.6,
+      "fuku": null
+     },
+     "3": {
+      "tan": 14.6,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.2,
+      "fuku": null
+     },
+     "5": {
+      "tan": 17.5,
+      "fuku": null
+     },
+     "6": {
+      "tan": 11.2,
+      "fuku": null
+     },
+     "7": {
+      "tan": 10.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 5.0,
+      "fuku": null
+     },
+     "9": {
+      "tan": 45.2,
+      "fuku": null
+     },
+     "10": {
+      "tan": 23.6,
+      "fuku": null
+     },
+     "11": {
+      "tan": 13.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 7.6,
+      "fuku": null
+     },
+     "13": {
+      "tan": 13.9,
+      "fuku": null
+     },
+     "14": {
+      "tan": 5.9,
+      "fuku": null
+     },
+     "15": {
+      "tan": 31.2,
+      "fuku": null
+     },
+     "16": {
+      "tan": 12.8,
+      "fuku": null
+     }
+    }
    }
   ]
  },
@@ -6209,6 +8318,136 @@
       "fuku": null
      }
     }
+   },
+   {
+    "t": "2026-12-05T13:28:47.270169+09:00",
+    "odds": {
+     "1": {
+      "tan": 8.7,
+      "fuku": null
+     },
+     "2": {
+      "tan": 10.0,
+      "fuku": null
+     },
+     "3": {
+      "tan": 19.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 55.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 93.2,
+      "fuku": null
+     },
+     "6": {
+      "tan": 3.2,
+      "fuku": null
+     },
+     "7": {
+      "tan": 34.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 10.7,
+      "fuku": null
+     },
+     "9": {
+      "tan": 4.3,
+      "fuku": null
+     },
+     "10": {
+      "tan": 56.5,
+      "fuku": null
+     },
+     "11": {
+      "tan": 25.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 15.3,
+      "fuku": null
+     },
+     "13": {
+      "tan": 18.4,
+      "fuku": null
+     },
+     "14": {
+      "tan": 15.1,
+      "fuku": null
+     },
+     "15": {
+      "tan": 18.3,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:44:05.599356+09:00",
+    "odds": {
+     "1": {
+      "tan": 8.7,
+      "fuku": null
+     },
+     "2": {
+      "tan": 10.0,
+      "fuku": null
+     },
+     "3": {
+      "tan": 19.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 55.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 93.2,
+      "fuku": null
+     },
+     "6": {
+      "tan": 3.2,
+      "fuku": null
+     },
+     "7": {
+      "tan": 34.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 10.7,
+      "fuku": null
+     },
+     "9": {
+      "tan": 4.3,
+      "fuku": null
+     },
+     "10": {
+      "tan": 56.5,
+      "fuku": null
+     },
+     "11": {
+      "tan": 25.1,
+      "fuku": null
+     },
+     "12": {
+      "tan": 15.3,
+      "fuku": null
+     },
+     "13": {
+      "tan": 18.4,
+      "fuku": null
+     },
+     "14": {
+      "tan": 15.1,
+      "fuku": null
+     },
+     "15": {
+      "tan": 18.3,
+      "fuku": null
+     }
+    }
    }
   ]
  },
@@ -6261,6 +8500,55 @@
      },
      "11": {
       "tan": 19.2,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:28:52.088810+09:00",
+    "odds": {
+     "1": {
+      "tan": 3.4,
+      "fuku": null
+     },
+     "2": {
+      "tan": 35.9,
+      "fuku": null
+     },
+     "3": {
+      "tan": 55.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 1.7,
+      "fuku": null
+     },
+     "5": {
+      "tan": 39.2,
+      "fuku": null
+     },
+     "6": {
+      "tan": 48.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 52.4,
+      "fuku": null
+     },
+     "8": {
+      "tan": 12.7,
+      "fuku": null
+     },
+     "9": {
+      "tan": 80.4,
+      "fuku": null
+     },
+     "10": {
+      "tan": 12.4,
+      "fuku": null
+     },
+     "11": {
+      "tan": 9.1,
       "fuku": null
      }
     }
@@ -6320,6 +8608,59 @@
      },
      "12": {
       "tan": 18.4,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:28:56.652998+09:00",
+    "odds": {
+     "1": {
+      "tan": 5.6,
+      "fuku": null
+     },
+     "2": {
+      "tan": 9.6,
+      "fuku": null
+     },
+     "3": {
+      "tan": 20.1,
+      "fuku": null
+     },
+     "4": {
+      "tan": 8.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 7.9,
+      "fuku": null
+     },
+     "6": {
+      "tan": 22.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 109.3,
+      "fuku": null
+     },
+     "8": {
+      "tan": 4.1,
+      "fuku": null
+     },
+     "9": {
+      "tan": 5.9,
+      "fuku": null
+     },
+     "10": {
+      "tan": 8.0,
+      "fuku": null
+     },
+     "11": {
+      "tan": 24.9,
+      "fuku": null
+     },
+     "12": {
+      "tan": 19.2,
       "fuku": null
      }
     }
@@ -6406,6 +8747,83 @@
       "fuku": null
      }
     }
+   },
+   {
+    "t": "2026-12-05T13:29:01.439524+09:00",
+    "odds": {
+     "1": {
+      "tan": 7.0,
+      "fuku": null
+     },
+     "2": {
+      "tan": 49.2,
+      "fuku": null
+     },
+     "3": {
+      "tan": 26.9,
+      "fuku": null
+     },
+     "4": {
+      "tan": 25.9,
+      "fuku": null
+     },
+     "5": {
+      "tan": 8.9,
+      "fuku": null
+     },
+     "6": {
+      "tan": 17.6,
+      "fuku": null
+     },
+     "7": {
+      "tan": 31.4,
+      "fuku": null
+     },
+     "8": {
+      "tan": 147.6,
+      "fuku": null
+     },
+     "9": {
+      "tan": 9.7,
+      "fuku": null
+     },
+     "10": {
+      "tan": 109.9,
+      "fuku": null
+     },
+     "11": {
+      "tan": 11.0,
+      "fuku": null
+     },
+     "12": {
+      "tan": 207.7,
+      "fuku": null
+     },
+     "13": {
+      "tan": 3.6,
+      "fuku": null
+     },
+     "14": {
+      "tan": 8.0,
+      "fuku": null
+     },
+     "15": {
+      "tan": 6.1,
+      "fuku": null
+     },
+     "16": {
+      "tan": 215.2,
+      "fuku": null
+     },
+     "17": {
+      "tan": 54.6,
+      "fuku": null
+     },
+     "18": {
+      "tan": 55.5,
+      "fuku": null
+     }
+    }
    }
   ]
  },
@@ -6474,6 +8892,71 @@
      },
      "15": {
       "tan": 131.0,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:29:06.070777+09:00",
+    "odds": {
+     "1": {
+      "tan": 11.2,
+      "fuku": null
+     },
+     "2": {
+      "tan": 107.6,
+      "fuku": null
+     },
+     "3": {
+      "tan": 5.2,
+      "fuku": null
+     },
+     "4": {
+      "tan": 23.9,
+      "fuku": null
+     },
+     "5": {
+      "tan": 70.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 45.2,
+      "fuku": null
+     },
+     "7": {
+      "tan": 107.7,
+      "fuku": null
+     },
+     "8": {
+      "tan": 12.2,
+      "fuku": null
+     },
+     "9": {
+      "tan": 6.1,
+      "fuku": null
+     },
+     "10": {
+      "tan": 30.0,
+      "fuku": null
+     },
+     "11": {
+      "tan": 6.6,
+      "fuku": null
+     },
+     "12": {
+      "tan": 12.5,
+      "fuku": null
+     },
+     "13": {
+      "tan": 3.5,
+      "fuku": null
+     },
+     "14": {
+      "tan": 13.0,
+      "fuku": null
+     },
+     "15": {
+      "tan": 141.3,
       "fuku": null
      }
     }
@@ -6560,6 +9043,83 @@
       "fuku": null
      }
     }
+   },
+   {
+    "t": "2026-12-05T13:29:10.630330+09:00",
+    "odds": {
+     "1": {
+      "tan": 7.8,
+      "fuku": null
+     },
+     "2": {
+      "tan": 44.5,
+      "fuku": null
+     },
+     "3": {
+      "tan": 6.4,
+      "fuku": null
+     },
+     "4": {
+      "tan": 8.0,
+      "fuku": null
+     },
+     "5": {
+      "tan": 104.8,
+      "fuku": null
+     },
+     "6": {
+      "tan": 18.8,
+      "fuku": null
+     },
+     "7": {
+      "tan": 30.1,
+      "fuku": null
+     },
+     "8": {
+      "tan": 27.1,
+      "fuku": null
+     },
+     "9": {
+      "tan": 36.0,
+      "fuku": null
+     },
+     "10": {
+      "tan": 5.0,
+      "fuku": null
+     },
+     "11": {
+      "tan": 7.8,
+      "fuku": null
+     },
+     "12": {
+      "tan": 22.8,
+      "fuku": null
+     },
+     "13": {
+      "tan": 23.0,
+      "fuku": null
+     },
+     "14": {
+      "tan": 28.9,
+      "fuku": null
+     },
+     "15": {
+      "tan": 38.7,
+      "fuku": null
+     },
+     "16": {
+      "tan": 11.4,
+      "fuku": null
+     },
+     "17": {
+      "tan": 27.6,
+      "fuku": null
+     },
+     "18": {
+      "tan": 15.6,
+      "fuku": null
+     }
+    }
    }
   ]
  },
@@ -6624,6 +9184,67 @@
      },
      "14": {
       "tan": 38.7,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:29:15.181568+09:00",
+    "odds": {
+     "1": {
+      "tan": 14.7,
+      "fuku": null
+     },
+     "2": {
+      "tan": 6.1,
+      "fuku": null
+     },
+     "3": {
+      "tan": 22.6,
+      "fuku": null
+     },
+     "4": {
+      "tan": 56.4,
+      "fuku": null
+     },
+     "5": {
+      "tan": 15.1,
+      "fuku": null
+     },
+     "6": {
+      "tan": 10.1,
+      "fuku": null
+     },
+     "7": {
+      "tan": 5.0,
+      "fuku": null
+     },
+     "8": {
+      "tan": 3.9,
+      "fuku": null
+     },
+     "9": {
+      "tan": 4.5,
+      "fuku": null
+     },
+     "10": {
+      "tan": 74.3,
+      "fuku": null
+     },
+     "11": {
+      "tan": 85.8,
+      "fuku": null
+     },
+     "12": {
+      "tan": 30.9,
+      "fuku": null
+     },
+     "13": {
+      "tan": 23.8,
+      "fuku": null
+     },
+     "14": {
+      "tan": 42.4,
       "fuku": null
      }
     }
@@ -6699,6 +9320,75 @@
      },
      "16": {
       "tan": 8.7,
+      "fuku": null
+     }
+    }
+   },
+   {
+    "t": "2026-12-05T13:29:19.679451+09:00",
+    "odds": {
+     "1": {
+      "tan": 17.2,
+      "fuku": null
+     },
+     "2": {
+      "tan": 13.9,
+      "fuku": null
+     },
+     "3": {
+      "tan": 3.8,
+      "fuku": null
+     },
+     "4": {
+      "tan": 3.6,
+      "fuku": null
+     },
+     "5": {
+      "tan": 18.5,
+      "fuku": null
+     },
+     "6": {
+      "tan": 36.5,
+      "fuku": null
+     },
+     "7": {
+      "tan": 9.6,
+      "fuku": null
+     },
+     "8": {
+      "tan": 9.9,
+      "fuku": null
+     },
+     "9": {
+      "tan": 30.7,
+      "fuku": null
+     },
+     "10": {
+      "tan": 47.1,
+      "fuku": null
+     },
+     "11": {
+      "tan": 33.3,
+      "fuku": null
+     },
+     "12": {
+      "tan": 79.5,
+      "fuku": null
+     },
+     "13": {
+      "tan": 27.8,
+      "fuku": null
+     },
+     "14": {
+      "tan": 41.1,
+      "fuku": null
+     },
+     "15": {
+      "tan": 36.3,
+      "fuku": null
+     },
+     "16": {
+      "tan": 8.6,
       "fuku": null
      }
     }
