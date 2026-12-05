@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T10:29:23.459533",
+ "updated_at": "2026-12-05T02:44:04.930224",
  "race_count": 72,
  "races": {
   "202606050101": {
@@ -96,9 +96,9 @@
    "race_name": "葉牡丹賞",
    "venue": "中山",
    "race_no": 9,
-   "start_time": "14:30",
+   "start_time": "14:31",
    "course": "芝2000m",
-   "course_info": "14:30発走 芝2000m",
+   "course_info": "14:31発走 芝2000m",
    "is_past": false
   },
   "202606050110": {
@@ -393,9 +393,9 @@
    "race_name": "3歳以上1勝クラス",
    "venue": "中京",
    "race_no": 12,
-   "start_time": "16:00",
+   "start_time": "16:01",
    "course": "芝1400m",
-   "course_info": "16:00発走 芝1400m",
+   "course_info": "16:01発走 芝1400m",
    "is_past": false
   },
   "202606050201": {
@@ -438,8 +438,8 @@
    "venue": "中山",
    "race_no": 4,
    "start_time": "11:20",
-   "course": "ダ2880m",
-   "course_info": "11:20発走 ダ2880m",
+   "course": "障2880m",
+   "course_info": "11:20発走 障2880m",
    "is_past": false
   },
   "202606050205": {
