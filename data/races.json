@@ -1,403 +1,7 @@
 {
- "updated_at": "2026-12-05T02:44:04.930224",
- "race_count": 72,
+ "updated_at": "2026-12-06T01:58:53.990115",
+ "race_count": 37,
  "races": {
-  "202606050101": {
-   "race_id": "202606050101",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "中山",
-   "race_no": 1,
-   "start_time": "10:00",
-   "course": "ダ1200m",
-   "course_info": "10:00発走 ダ1200m",
-   "is_past": false
-  },
-  "202606050102": {
-   "race_id": "202606050102",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "中山",
-   "race_no": 2,
-   "start_time": "10:30",
-   "course": "ダ1800m",
-   "course_info": "10:30発走 ダ1800m",
-   "is_past": false
-  },
-  "202606050103": {
-   "race_id": "202606050103",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "中山",
-   "race_no": 3,
-   "start_time": "11:00",
-   "course": "芝1600m",
-   "course_info": "11:00発走 芝1600m",
-   "is_past": false
-  },
-  "202606050104": {
-   "race_id": "202606050104",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "中山",
-   "race_no": 4,
-   "start_time": "11:30",
-   "course": "ダ1800m",
-   "course_info": "11:30発走 ダ1800m",
-   "is_past": false
-  },
-  "202606050105": {
-   "race_id": "202606050105",
-   "date": "20261205",
-   "race_name": "2歳新馬",
-   "venue": "中山",
-   "race_no": 5,
-   "start_time": "12:20",
-   "course": "芝2000m",
-   "course_info": "12:20発走 芝2000m",
-   "is_past": false
-  },
-  "202606050106": {
-   "race_id": "202606050106",
-   "date": "20261205",
-   "race_name": "2歳新馬",
-   "venue": "中山",
-   "race_no": 6,
-   "start_time": "12:50",
-   "course": "ダ1800m",
-   "course_info": "12:50発走 ダ1800m",
-   "is_past": false
-  },
-  "202606050107": {
-   "race_id": "202606050107",
-   "date": "20261205",
-   "race_name": "3歳以上1勝クラス",
-   "venue": "中山",
-   "race_no": 7,
-   "start_time": "13:20",
-   "course": "ダ1200m",
-   "course_info": "13:20発走 ダ1200m",
-   "is_past": false
-  },
-  "202606050108": {
-   "race_id": "202606050108",
-   "date": "20261205",
-   "race_name": "イルミネJS",
-   "venue": "中山",
-   "race_no": 8,
-   "start_time": "13:55",
-   "course": "障3570m",
-   "course_info": "13:55発走 障3570m",
-   "is_past": false
-  },
-  "202606050109": {
-   "race_id": "202606050109",
-   "date": "20261205",
-   "race_name": "葉牡丹賞",
-   "venue": "中山",
-   "race_no": 9,
-   "start_time": "14:31",
-   "course": "芝2000m",
-   "course_info": "14:31発走 芝2000m",
-   "is_past": false
-  },
-  "202606050110": {
-   "race_id": "202606050110",
-   "date": "20261205",
-   "race_name": "鹿島特別",
-   "venue": "中山",
-   "race_no": 10,
-   "start_time": "15:05",
-   "course": "ダ1800m",
-   "course_info": "15:05発走 ダ1800m",
-   "is_past": false
-  },
-  "202606050111": {
-   "race_id": "202606050111",
-   "date": "20261205",
-   "race_name": "ステイヤーズ",
-   "venue": "中山",
-   "race_no": 11,
-   "start_time": "15:45",
-   "course": "芝3600m",
-   "course_info": "15:45発走 芝3600m",
-   "is_past": false
-  },
-  "202606050112": {
-   "race_id": "202606050112",
-   "date": "20261205",
-   "race_name": "3歳以上2勝クラス",
-   "venue": "中山",
-   "race_no": 12,
-   "start_time": "16:20",
-   "course": "芝1200m",
-   "course_info": "16:20発走 芝1200m",
-   "is_past": false
-  },
-  "202609050101": {
-   "race_id": "202609050101",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "阪神",
-   "race_no": 1,
-   "start_time": "09:50",
-   "course": "ダ1400m",
-   "course_info": "09:50発走 ダ1400m",
-   "is_past": false
-  },
-  "202609050102": {
-   "race_id": "202609050102",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "阪神",
-   "race_no": 2,
-   "start_time": "10:20",
-   "course": "芝1600m",
-   "course_info": "10:20発走 芝1600m",
-   "is_past": false
-  },
-  "202609050103": {
-   "race_id": "202609050103",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "阪神",
-   "race_no": 3,
-   "start_time": "10:50",
-   "course": "ダ1800m",
-   "course_info": "10:50発走 ダ1800m",
-   "is_past": false
-  },
-  "202609050104": {
-   "race_id": "202609050104",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "阪神",
-   "race_no": 4,
-   "start_time": "11:20",
-   "course": "芝1800m",
-   "course_info": "11:20発走 芝1800m",
-   "is_past": false
-  },
-  "202609050105": {
-   "race_id": "202609050105",
-   "date": "20261205",
-   "race_name": "2歳新馬",
-   "venue": "阪神",
-   "race_no": 5,
-   "start_time": "12:10",
-   "course": "芝2000m",
-   "course_info": "12:10発走 芝2000m",
-   "is_past": false
-  },
-  "202609050106": {
-   "race_id": "202609050106",
-   "date": "20261205",
-   "race_name": "2歳新馬",
-   "venue": "阪神",
-   "race_no": 6,
-   "start_time": "12:40",
-   "course": "ダ1200m",
-   "course_info": "12:40発走 ダ1200m",
-   "is_past": false
-  },
-  "202609050107": {
-   "race_id": "202609050107",
-   "date": "20261205",
-   "race_name": "3歳以上1勝クラス",
-   "venue": "阪神",
-   "race_no": 7,
-   "start_time": "13:10",
-   "course": "ダ1800m",
-   "course_info": "13:10発走 ダ1800m",
-   "is_past": false
-  },
-  "202609050108": {
-   "race_id": "202609050108",
-   "date": "20261205",
-   "race_name": "さざんか賞",
-   "venue": "阪神",
-   "race_no": 8,
-   "start_time": "13:45",
-   "course": "芝1200m",
-   "course_info": "13:45発走 芝1200m",
-   "is_past": false
-  },
-  "202609050109": {
-   "race_id": "202609050109",
-   "date": "20261205",
-   "race_name": "3歳以上2勝クラス",
-   "venue": "阪神",
-   "race_no": 9,
-   "start_time": "14:20",
-   "course": "ダ1200m",
-   "course_info": "14:20発走 ダ1200m",
-   "is_past": false
-  },
-  "202609050110": {
-   "race_id": "202609050110",
-   "date": "20261205",
-   "race_name": "妙見山S",
-   "venue": "阪神",
-   "race_no": 10,
-   "start_time": "14:55",
-   "course": "ダ1200m",
-   "course_info": "14:55発走 ダ1200m",
-   "is_past": false
-  },
-  "202609050111": {
-   "race_id": "202609050111",
-   "date": "20261205",
-   "race_name": "鳴尾記念",
-   "venue": "阪神",
-   "race_no": 11,
-   "start_time": "15:30",
-   "course": "芝1800m",
-   "course_info": "15:30発走 芝1800m",
-   "is_past": false
-  },
-  "202609050112": {
-   "race_id": "202609050112",
-   "date": "20261205",
-   "race_name": "3歳以上1勝クラス",
-   "venue": "阪神",
-   "race_no": 12,
-   "start_time": "16:10",
-   "course": "芝2000m",
-   "course_info": "16:10発走 芝2000m",
-   "is_past": false
-  },
-  "202607040101": {
-   "race_id": "202607040101",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "中京",
-   "race_no": 1,
-   "start_time": "09:40",
-   "course": "ダ1400m",
-   "course_info": "09:40発走 ダ1400m",
-   "is_past": false
-  },
-  "202607040102": {
-   "race_id": "202607040102",
-   "date": "20261205",
-   "race_name": "3歳以上1勝クラス",
-   "venue": "中京",
-   "race_no": 2,
-   "start_time": "10:10",
-   "course": "ダ1800m",
-   "course_info": "10:10発走 ダ1800m",
-   "is_past": false
-  },
-  "202607040103": {
-   "race_id": "202607040103",
-   "date": "20261205",
-   "race_name": "3歳以上1勝クラス",
-   "venue": "中京",
-   "race_no": 3,
-   "start_time": "10:40",
-   "course": "ダ1400m",
-   "course_info": "10:40発走 ダ1400m",
-   "is_past": false
-  },
-  "202607040104": {
-   "race_id": "202607040104",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "中京",
-   "race_no": 4,
-   "start_time": "11:10",
-   "course": "芝1600m",
-   "course_info": "11:10発走 芝1600m",
-   "is_past": false
-  },
-  "202607040105": {
-   "race_id": "202607040105",
-   "date": "20261205",
-   "race_name": "2歳未勝利",
-   "venue": "中京",
-   "race_no": 5,
-   "start_time": "12:00",
-   "course": "芝2000m",
-   "course_info": "12:00発走 芝2000m",
-   "is_past": false
-  },
-  "202607040106": {
-   "race_id": "202607040106",
-   "date": "20261205",
-   "race_name": "3歳以上1勝クラス",
-   "venue": "中京",
-   "race_no": 6,
-   "start_time": "12:30",
-   "course": "ダ1900m",
-   "course_info": "12:30発走 ダ1900m",
-   "is_past": false
-  },
-  "202607040107": {
-   "race_id": "202607040107",
-   "date": "20261205",
-   "race_name": "3歳以上1勝クラス",
-   "venue": "中京",
-   "race_no": 7,
-   "start_time": "13:00",
-   "course": "ダ1200m",
-   "course_info": "13:00発走 ダ1200m",
-   "is_past": false
-  },
-  "202607040108": {
-   "race_id": "202607040108",
-   "date": "20261205",
-   "race_name": "3歳以上1勝クラス",
-   "venue": "中京",
-   "race_no": 8,
-   "start_time": "13:30",
-   "course": "芝2000m",
-   "course_info": "13:30発走 芝2000m",
-   "is_past": false
-  },
-  "202607040109": {
-   "race_id": "202607040109",
-   "date": "20261205",
-   "race_name": "こうやまき賞",
-   "venue": "中京",
-   "race_no": 9,
-   "start_time": "14:05",
-   "course": "芝1600m",
-   "course_info": "14:05発走 芝1600m",
-   "is_past": false
-  },
-  "202607040110": {
-   "race_id": "202607040110",
-   "date": "20261205",
-   "race_name": "中京日経賞",
-   "venue": "中京",
-   "race_no": 10,
-   "start_time": "14:40",
-   "course": "ダ1800m",
-   "course_info": "14:40発走 ダ1800m",
-   "is_past": false
-  },
-  "202607040111": {
-   "race_id": "202607040111",
-   "date": "20261205",
-   "race_name": "飛騨S",
-   "venue": "中京",
-   "race_no": 11,
-   "start_time": "15:15",
-   "course": "芝1600m",
-   "course_info": "15:15発走 芝1600m",
-   "is_past": false
-  },
-  "202607040112": {
-   "race_id": "202607040112",
-   "date": "20261205",
-   "race_name": "3歳以上1勝クラス",
-   "venue": "中京",
-   "race_no": 12,
-   "start_time": "16:01",
-   "course": "芝1400m",
-   "course_info": "16:01発走 芝1400m",
-   "is_past": false
-  },
   "202606050201": {
    "race_id": "202606050201",
    "date": "20261206",
@@ -580,9 +184,9 @@
    "race_name": "2歳新馬",
    "venue": "阪神",
    "race_no": 5,
-   "start_time": "12:00",
+   "start_time": "12:01",
    "course": "芝1600m",
-   "course_info": "12:00発走 芝1600m",
+   "course_info": "12:01発走 芝1600m",
    "is_past": false
   },
   "202609050206": {
@@ -602,9 +206,9 @@
    "race_name": "2歳1勝クラス",
    "venue": "阪神",
    "race_no": 7,
-   "start_time": "13:00",
+   "start_time": "13:01",
    "course": "ダ1200m",
-   "course_info": "13:00発走 ダ1200m",
+   "course_info": "13:01発走 ダ1200m",
    "is_past": false
   },
   "202609050208": {
@@ -624,9 +228,9 @@
    "race_name": "豊中特別",
    "venue": "阪神",
    "race_no": 9,
-   "start_time": "14:00",
+   "start_time": "14:01",
    "course": "芝1800m",
-   "course_info": "14:00発走 芝1800m",
+   "course_info": "14:01発走 芝1800m",
    "is_past": false
   },
   "202609050210": {
@@ -646,9 +250,9 @@
    "race_name": "りんくうS",
    "venue": "阪神",
    "race_no": 11,
-   "start_time": "15:10",
+   "start_time": "15:11",
    "course": "ダ1200m",
-   "course_info": "15:10発走 ダ1200m",
+   "course_info": "15:11発走 ダ1200m",
    "is_past": false
   },
   "202609050212": {
@@ -657,9 +261,9 @@
    "race_name": "3歳以上2勝クラス",
    "venue": "阪神",
    "race_no": 12,
-   "start_time": "16:00",
+   "start_time": "16:01",
    "course": "芝1400m",
-   "course_info": "16:00発走 芝1400m",
+   "course_info": "16:01発走 芝1400m",
    "is_past": false
   },
   "202607040201": {
@@ -767,9 +371,9 @@
    "race_name": "志摩特別",
    "venue": "中京",
    "race_no": 10,
-   "start_time": "15:00",
+   "start_time": "15:01",
    "course": "芝1600m",
-   "course_info": "15:00発走 芝1600m",
+   "course_info": "15:01発走 芝1600m",
    "is_past": false
   },
   "202607040211": {
@@ -792,6 +396,17 @@
    "start_time": "16:25",
    "course": "ダ1400m",
    "course_info": "16:25発走 ダ1400m",
+   "is_past": false
+  },
+  "202609050411": {
+   "race_id": "202609050411",
+   "date": "20261213",
+   "race_name": "阪神JF",
+   "venue": "阪神",
+   "race_no": 11,
+   "start_time": "15:40",
+   "course": "芝1600m",
+   "course_info": "15:40発走 芝1600m",
    "is_past": false
   }
  }
