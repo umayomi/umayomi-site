@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T10:43:32.152336",
+ "updated_at": "2026-12-12T10:50:42.201059",
  "race_count": 72,
  "races": {
   "202606050301": {
@@ -261,9 +261,9 @@
    "race_name": "3歳以上2勝クラス",
    "venue": "阪神",
    "race_no": 12,
-   "start_time": "16:00",
+   "start_time": "16:01",
    "course": "芝1800m",
-   "course_info": "16:00発走 芝1800m",
+   "course_info": "16:01発走 芝1800m",
    "is_past": false
   },
   "202607040301": {
@@ -371,9 +371,9 @@
    "race_name": "一宮特別",
    "venue": "中京",
    "race_no": 10,
-   "start_time": "15:00",
+   "start_time": "15:01",
    "course": "芝2200m",
-   "course_info": "15:00発走 芝2200m",
+   "course_info": "15:01発走 芝2200m",
    "is_past": false
   },
   "202607040311": {
@@ -438,8 +438,8 @@
    "venue": "中山",
    "race_no": 4,
    "start_time": "11:20",
-   "course": "ダ2880m",
-   "course_info": "11:20発走 ダ2880m",
+   "course": "障2880m",
+   "course_info": "11:20発走 障2880m",
    "is_past": false
   },
   "202606050405": {
