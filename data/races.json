@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T00:00:23.804798",
+ "updated_at": "2026-12-18T23:59:53.613960",
  "race_count": 72,
  "races": {
   "202606050501": {
@@ -96,9 +96,9 @@
    "race_name": "ひいらぎ賞",
    "venue": "中山",
    "race_no": 9,
-   "start_time": "14:30",
+   "start_time": "14:31",
    "course": "芝1600m",
-   "course_info": "14:30発走 芝1600m",
+   "course_info": "14:31発走 芝1600m",
    "is_past": false
   },
   "202606050510": {
@@ -174,8 +174,8 @@
    "venue": "阪神",
    "race_no": 4,
    "start_time": "11:25",
-   "course": "ダ3110m",
-   "course_info": "11:25発走 ダ3110m",
+   "course": "障3110m",
+   "course_info": "11:25発走 障3110m",
    "is_past": false
   },
   "202609050505": {
@@ -346,7 +346,7 @@
   "202607040508": {
    "race_id": "202607040508",
    "date": "20261219",
-   "race_name": "YJSFR1",
+   "race_name": "YJSF名1",
    "venue": "中京",
    "race_no": 8,
    "start_time": "13:35",
@@ -368,7 +368,7 @@
   "202607040510": {
    "race_id": "202607040510",
    "date": "20261219",
-   "race_name": "YJSFR2",
+   "race_name": "YJSF名2",
    "venue": "中京",
    "race_no": 10,
    "start_time": "14:45",
@@ -393,9 +393,9 @@
    "race_name": "3歳以上1勝クラス",
    "venue": "中京",
    "race_no": 12,
-   "start_time": "16:00",
+   "start_time": "16:01",
    "course": "芝1400m",
-   "course_info": "16:00発走 芝1400m",
+   "course_info": "16:01発走 芝1400m",
    "is_past": false
   },
   "202606050601": {
