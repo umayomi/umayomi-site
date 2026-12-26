@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:58:11.228819",
+ "updated_at": "2026-12-26T00:44:46.469670",
  "race_count": 48,
  "races": {
   "202606050701": {
@@ -107,9 +107,9 @@
    "race_name": "中山大障害",
    "venue": "中山",
    "race_no": 10,
-   "start_time": "15:00",
+   "start_time": "15:01",
    "course": "障4100m",
-   "course_info": "15:00発走 障4100m",
+   "course_info": "15:01発走 障4100m",
    "is_past": false
   },
   "202606050711": {
